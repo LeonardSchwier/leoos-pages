@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drivers wake the hardware | Boot | LeoOS</title>
+<meta name="description" content="Each chip gets a small program, a driver, that knows how to talk to it.">
+<meta property="og:site_name" content="LeoOS">
+<meta property="og:title" content="Drivers wake the hardware | Boot | LeoOS">
+<meta property="og:description" content="Each chip gets a small program, a driver, that knows how to talk to it.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Drivers wake the hardware | Boot | LeoOS">
+<meta name="twitter:description" content="Each chip gets a small program, a driver, that knows how to talk to it.">
+<meta name="theme-color" content="#f3efe4">
+<link rel="icon" type="image/svg+xml" href="/leoos-pages/brand/favicon.svg">
+<link rel="apple-touch-icon" href="/leoos-pages/brand/apple-touch-icon.png">
+<link rel="manifest" href="/leoos-pages/manifest.webmanifest">
+  <script type="module" crossorigin src="/leoos-pages/assets/index-D3BgfexC.js"></script>
+  <link rel="stylesheet" crossorigin href="/leoos-pages/assets/index-BKAZsDAO.css">
+<meta property="og:url" content="https://leonardschwier.github.io/leoos-pages/journeys/boot/drivers">
+<meta property="og:image" content="https://leonardschwier.github.io/leoos-pages/og/boot-drivers.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://leonardschwier.github.io/leoos-pages/og/boot-drivers.png">
+<link rel="canonical" href="https://leonardschwier.github.io/leoos-pages/journeys/boot/drivers">
+</head>
+<body>
+<div id="app"><main class="prerender"><h1>Drivers wake the hardware</h1><p>Each chip gets a small program, a driver, that knows how to talk to it.</p><p>Hardware speaks many dialects. A driver is a translator for one chip. The kernel reads the device tree map and, for each entry, finds the matching driver. Clocks tick, power lines open, storage, battery gauge, camera and display each get their translator.</p><p>The driver core matches device tree compatible strings to drivers and calls their probe functions. Dependencies are resolved by deferred probing: the clock and regulator providers come first, then pinctrl, UFS, the display pipeline, the camera and the fuel gauge. For the screen, the Fairphone 5 device tree enables the &amp;mdss display subsystem and a DSI panel node (arch/arm64/boot/dts/qcom/qcm6490-fairphone-fp5.dts, from line 951), and kodiak.dtsi defines the display controller compatible qcom,sc7280-dpu.</p></main></div>
+<noscript><p>LeoOS needs JavaScript for its interactive journeys.</p></noscript>
+</body>
+</html>

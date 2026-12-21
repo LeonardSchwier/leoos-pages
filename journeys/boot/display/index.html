@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Display pipeline | Boot | LeoOS</title>
+<meta name="description" content="The graphics driver connects the processor to the screen panel.">
+<meta property="og:site_name" content="LeoOS">
+<meta property="og:title" content="Display pipeline | Boot | LeoOS">
+<meta property="og:description" content="The graphics driver connects the processor to the screen panel.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Display pipeline | Boot | LeoOS">
+<meta name="twitter:description" content="The graphics driver connects the processor to the screen panel.">
+<meta name="theme-color" content="#f3efe4">
+<link rel="icon" type="image/svg+xml" href="/leoos-pages/brand/favicon.svg">
+<link rel="apple-touch-icon" href="/leoos-pages/brand/apple-touch-icon.png">
+<link rel="manifest" href="/leoos-pages/manifest.webmanifest">
+  <script type="module" crossorigin src="/leoos-pages/assets/index-D3BgfexC.js"></script>
+  <link rel="stylesheet" crossorigin href="/leoos-pages/assets/index-BKAZsDAO.css">
+<meta property="og:url" content="https://leonardschwier.github.io/leoos-pages/journeys/boot/display">
+<meta property="og:image" content="https://leonardschwier.github.io/leoos-pages/og/boot-display.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://leonardschwier.github.io/leoos-pages/og/boot-display.png">
+<link rel="canonical" href="https://leonardschwier.github.io/leoos-pages/journeys/boot/display">
+</head>
+<body>
+<div id="app"><main class="prerender"><h1>Display pipeline</h1><p>The graphics driver connects the processor to the screen panel.</p><p>Pictures travel from the processor to the screen over a fast cable. The graphics driver sets up that cable, switches on the panel, and creates a frame buffer: a rectangle of memory where each number is the colour of one dot on the screen. On this phone the screen is a 1224 by 2700 dot OLED panel that refreshes 90 times a second. Whatever a program writes to the frame buffer appears on the display.</p><p>Linux uses DRM/KMS. The msm driver (drivers/gpu/drm/msm/) binds the display controller node compatible qcom,sc7280-dpu from kodiak.dtsi (matched in drivers/gpu/drm/msm/disp/dpu1/dpu_kms.c, hardware layout in .../dpu1/catalog/dpu_7_2_sc7280.h). The DPU composes layers and feeds the DSI link (qcom,sc7280-dsi-ctrl, 4 data lanes). The panel node in qcm6490-fairphone-fp5.dts is compatible fairphone,fp5-rm692e5-boe, raydium,rm692e5, and is handled by drivers/gpu/drm/panel/panel-raydium-rm692e5.c. That driver sets a 1224x2700 mode at 90 Hz and uses display stream compression (DSC). KMS sets the video mode and scans out a framebuffer. Until then, the bootloader's framebuffer is described as a simple-framebuffer in the chosen node (1224x2700, a8r8g8b8).</p></main></div>
+<noscript><p>LeoOS needs JavaScript for its interactive journeys.</p></noscript>
+</body>
+</html>
