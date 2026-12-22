@@ -35,7 +35,7 @@ button:hover{background:var(--moss);color:var(--paper)}
 </div>
 <script>
 const NAME="LeoOS";
-const MOTTO="Local. Extensible. Open.";
+const MOTTO="Local. Extensible. Open. Operating System.";
 const DUR=10;
 const MOSS=[63,93,58],PALE=[207,224,185];
 const PETAL=(r1,w,c)=>{const L=r1-66,n=v=>+v.toFixed(1),y=n(100-66),tip=n(100-r1);return `M${n(100-w)},${y}C${n(100-w)},${n(y-L*.55)} ${n(100+c-w*.3)},${n(tip+L*.2)} ${n(100+c)},${tip}C${n(100+c+w*.45)},${n(tip+L*.32)} ${n(100+w)},${n(y-L*.45)} ${n(100+w)},${y}Z`};
@@ -93,7 +93,7 @@ const pop=(o,k,x,y,sy)=>{o.setAttribute('opacity',k>0?1:0);o.setAttribute('trans
 const wordG=el('g',{},par);
 const FONT="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
 const motto=el('text',{id:'motto',x:MX,y:MOTTO_Y,'font-size':24,'font-weight':500,'letter-spacing':.5,'text-anchor':'middle','font-family':FONT,fill:'currentColor',opacity:0},wordG);
-motto.textContent=MOTTO;
+motto.textContent=MOTTO; motto.setAttribute('font-size', Math.min(24, 24 * 350 / motto.getComputedTextLength()));
 $('boot-logo-title').textContent=`${NAME}. ${MOTTO}`;
 const letters=[];
 const WB={x0:0,x1:0,y0:TEXT_Y-58,y1:MOTTO_Y+10};

@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="898" viewBox="0 0 1040 898" font-family="Liberation Sans, Arial, sans-serif">
-<title>LeoOS · A native Linux phone</title>
+<title>LeoOS · System architecture</title>
 <rect x="0" y="0" width="1040" height="898" rx="22" fill="#f8f5ec"/>
-<text x="32" y="42" font-size="24" fill="#1f4029" font-weight="700">LeoOS   /   A native Linux phone</text>
-<text x="800" y="42" font-size="20" fill="#566652" font-weight="600">FAIRPHONE 5</text>
+<text x="32" y="42" font-size="24" fill="#1f4029" font-weight="700">LeoOS   /   System architecture</text>
 <rect x="32" y="70" width="320" height="54" rx="9" fill="#dcecfb"/>
 <rect x="43" y="81" width="32" height="32" rx="7" fill="#164f80"/>
 <text x="52" y="104" font-size="20" fill="white" font-weight="700">A</text>
