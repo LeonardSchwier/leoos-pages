@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="796" viewBox="0 0 1040 796" font-family="Liberation Sans, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="898" viewBox="0 0 1040 898" font-family="Liberation Sans, Arial, sans-serif">
 <title>LeoOS · A native Linux phone</title>
-<rect x="0" y="0" width="1040" height="796" rx="22" fill="#f8f5ec"/>
+<rect x="0" y="0" width="1040" height="898" rx="22" fill="#f8f5ec"/>
 <text x="32" y="42" font-size="24" fill="#1f4029" font-weight="700">LeoOS   /   A native Linux phone</text>
 <text x="800" y="42" font-size="20" fill="#566652" font-weight="600">FAIRPHONE 5</text>
 <rect x="32" y="70" width="320" height="54" rx="9" fill="#dcecfb"/>
@@ -15,60 +15,66 @@
 <rect x="699" y="81" width="32" height="32" rx="7" fill="#16563c"/>
 <text x="708" y="104" font-size="20" fill="white" font-weight="700">C</text>
 <text x="743" y="104" font-size="20" fill="#16563c" font-weight="600">Build from scratch</text>
-<text x="32" y="186" font-size="18" fill="#566652" font-weight="600">06</text>
+<text x="32" y="186" font-size="18" fill="#566652" font-weight="600">07</text>
 <text x="72" y="186" font-size="22" fill="#1f3025" font-weight="600">Applications</text>
 <rect x="32" y="197" width="976" height="54" rx="9" fill="#d5efdc"/>
 <rect x="43" y="208" width="32" height="32" rx="7" fill="#16563c"/>
 <text x="52" y="231" font-size="20" fill="white" font-weight="700">C</text>
 <text x="87" y="231" font-size="20" fill="#16563c" font-weight="600">Clock · Calendar · Contacts · Calculator</text>
-<text x="32" y="288" font-size="18" fill="#566652" font-weight="600">05</text>
-<text x="72" y="288" font-size="22" fill="#1f3025" font-weight="600">Phone shell</text>
+<text x="32" y="288" font-size="18" fill="#566652" font-weight="600">06</text>
+<text x="72" y="288" font-size="22" fill="#1f3025" font-weight="600">System services</text>
 <rect x="32" y="299" width="976" height="54" rx="9" fill="#d5efdc"/>
 <rect x="43" y="310" width="32" height="32" rx="7" fill="#16563c"/>
 <text x="52" y="333" font-size="20" fill="white" font-weight="700">C</text>
-<text x="87" y="333" font-size="20" fill="#16563c" font-weight="600">Lock screen · Launcher · Notification shade</text>
-<text x="32" y="390" font-size="18" fill="#566652" font-weight="600">04</text>
-<text x="72" y="390" font-size="22" fill="#1f3025" font-weight="600">Display &amp; input</text>
-<rect x="32" y="401" width="424" height="54" rx="9" fill="#dcecfb"/>
-<rect x="43" y="412" width="32" height="32" rx="7" fill="#164f80"/>
-<text x="52" y="435" font-size="20" fill="white" font-weight="700">A</text>
-<text x="87" y="435" font-size="20" fill="#164f80" font-weight="600">DRM/KMS · evdev</text>
-<rect x="464" y="401" width="544" height="54" rx="9" fill="#d5efdc"/>
-<rect x="475" y="412" width="32" height="32" rx="7" fill="#16563c"/>
-<text x="484" y="435" font-size="20" fill="white" font-weight="700">C</text>
-<text x="519" y="435" font-size="20" fill="#16563c" font-weight="600">C renderer · Touch gestures</text>
-<text x="32" y="492" font-size="18" fill="#566652" font-weight="600">03</text>
-<text x="72" y="492" font-size="22" fill="#1f3025" font-weight="600">Networking</text>
-<rect x="32" y="503" width="237" height="54" rx="9" fill="#dcecfb"/>
+<text x="87" y="333" font-size="20" fill="#16563c" font-weight="600">Action broker · Session portal · Permission grants · Egress gate · Security floor</text>
+<text x="32" y="390" font-size="18" fill="#566652" font-weight="600">05</text>
+<text x="72" y="390" font-size="22" fill="#1f3025" font-weight="600">Phone shell</text>
+<rect x="32" y="401" width="976" height="54" rx="9" fill="#d5efdc"/>
+<rect x="43" y="412" width="32" height="32" rx="7" fill="#16563c"/>
+<text x="52" y="435" font-size="20" fill="white" font-weight="700">C</text>
+<text x="87" y="435" font-size="20" fill="#16563c" font-weight="600">Lock screen · Launcher · Notification shade</text>
+<text x="32" y="492" font-size="18" fill="#566652" font-weight="600">04</text>
+<text x="72" y="492" font-size="22" fill="#1f3025" font-weight="600">Display &amp; input</text>
+<rect x="32" y="503" width="424" height="54" rx="9" fill="#dcecfb"/>
 <rect x="43" y="514" width="32" height="32" rx="7" fill="#164f80"/>
 <text x="52" y="537" font-size="20" fill="white" font-weight="700">A</text>
-<text x="87" y="537" font-size="20" fill="#164f80" font-weight="600">BusyBox DHCP client</text>
-<rect x="277" y="503" width="427" height="54" rx="9" fill="#ffe6c4"/>
-<rect x="288" y="514" width="32" height="32" rx="7" fill="#884209"/>
-<text x="297" y="537" font-size="20" fill="white" font-weight="700">B</text>
-<text x="332" y="537" font-size="20" fill="#884209" font-weight="600">Dropbear SSH and wpa_supplicant builds</text>
-<rect x="712" y="503" width="297" height="54" rx="9" fill="#d5efdc"/>
-<rect x="723" y="514" width="32" height="32" rx="7" fill="#16563c"/>
-<text x="732" y="537" font-size="20" fill="white" font-weight="700">C</text>
-<text x="767" y="537" font-size="20" fill="#16563c" font-weight="600">leoos-wifi · Route status</text>
-<text x="32" y="594" font-size="18" fill="#566652" font-weight="600">02</text>
-<text x="72" y="594" font-size="22" fill="#1f3025" font-weight="600">Early userspace</text>
-<rect x="32" y="605" width="449" height="54" rx="9" fill="#dcecfb"/>
+<text x="87" y="537" font-size="20" fill="#164f80" font-weight="600">DRM/KMS · evdev</text>
+<rect x="464" y="503" width="544" height="54" rx="9" fill="#d5efdc"/>
+<rect x="475" y="514" width="32" height="32" rx="7" fill="#16563c"/>
+<text x="484" y="537" font-size="20" fill="white" font-weight="700">C</text>
+<text x="519" y="537" font-size="20" fill="#16563c" font-weight="600">C renderer · Touch gestures</text>
+<text x="32" y="594" font-size="18" fill="#566652" font-weight="600">03</text>
+<text x="72" y="594" font-size="22" fill="#1f3025" font-weight="600">Networking</text>
+<rect x="32" y="605" width="237" height="54" rx="9" fill="#dcecfb"/>
 <rect x="43" y="616" width="32" height="32" rx="7" fill="#164f80"/>
 <text x="52" y="639" font-size="20" fill="white" font-weight="700">A</text>
-<text x="87" y="639" font-size="20" fill="#164f80" font-weight="600">BusyBox shell &amp; utilities</text>
-<rect x="489" y="605" width="519" height="54" rx="9" fill="#d5efdc"/>
-<rect x="500" y="616" width="32" height="32" rx="7" fill="#16563c"/>
-<text x="509" y="639" font-size="20" fill="white" font-weight="700">C</text>
-<text x="544" y="639" font-size="20" fill="#16563c" font-weight="600">PID 1 script · USB network setup</text>
-<text x="32" y="696" font-size="18" fill="#566652" font-weight="600">01</text>
-<text x="72" y="696" font-size="22" fill="#1f3025" font-weight="600">Kernel &amp; drivers</text>
-<rect x="32" y="707" width="484" height="54" rx="9" fill="#dcecfb"/>
+<text x="87" y="639" font-size="20" fill="#164f80" font-weight="600">BusyBox DHCP client</text>
+<rect x="277" y="605" width="427" height="54" rx="9" fill="#ffe6c4"/>
+<rect x="288" y="616" width="32" height="32" rx="7" fill="#884209"/>
+<text x="297" y="639" font-size="20" fill="white" font-weight="700">B</text>
+<text x="332" y="639" font-size="20" fill="#884209" font-weight="600">Dropbear SSH and wpa_supplicant builds</text>
+<rect x="712" y="605" width="297" height="54" rx="9" fill="#d5efdc"/>
+<rect x="723" y="616" width="32" height="32" rx="7" fill="#16563c"/>
+<text x="732" y="639" font-size="20" fill="white" font-weight="700">C</text>
+<text x="767" y="639" font-size="20" fill="#16563c" font-weight="600">leoos-wifi · Route status</text>
+<text x="32" y="696" font-size="18" fill="#566652" font-weight="600">02</text>
+<text x="72" y="696" font-size="22" fill="#1f3025" font-weight="600">Early userspace</text>
+<rect x="32" y="707" width="449" height="54" rx="9" fill="#dcecfb"/>
 <rect x="43" y="718" width="32" height="32" rx="7" fill="#164f80"/>
 <text x="52" y="741" font-size="20" fill="white" font-weight="700">A</text>
-<text x="87" y="741" font-size="20" fill="#164f80" font-weight="600">Linux · Goodix · ath11k Wi‑Fi</text>
-<rect x="524" y="707" width="484" height="54" rx="9" fill="#ffe6c4"/>
-<rect x="535" y="718" width="32" height="32" rx="7" fill="#884209"/>
-<text x="544" y="741" font-size="20" fill="white" font-weight="700">B</text>
-<text x="579" y="741" font-size="20" fill="#884209" font-weight="600">FP5 kernel config · PDM patch</text>
+<text x="87" y="741" font-size="20" fill="#164f80" font-weight="600">BusyBox shell &amp; utilities</text>
+<rect x="489" y="707" width="519" height="54" rx="9" fill="#d5efdc"/>
+<rect x="500" y="718" width="32" height="32" rx="7" fill="#16563c"/>
+<text x="509" y="741" font-size="20" fill="white" font-weight="700">C</text>
+<text x="544" y="741" font-size="20" fill="#16563c" font-weight="600">PID 1 script · USB network setup</text>
+<text x="32" y="798" font-size="18" fill="#566652" font-weight="600">01</text>
+<text x="72" y="798" font-size="22" fill="#1f3025" font-weight="600">Kernel &amp; drivers</text>
+<rect x="32" y="809" width="484" height="54" rx="9" fill="#dcecfb"/>
+<rect x="43" y="820" width="32" height="32" rx="7" fill="#164f80"/>
+<text x="52" y="843" font-size="20" fill="white" font-weight="700">A</text>
+<text x="87" y="843" font-size="20" fill="#164f80" font-weight="600">Linux · Goodix · ath11k Wi‑Fi</text>
+<rect x="524" y="809" width="484" height="54" rx="9" fill="#ffe6c4"/>
+<rect x="535" y="820" width="32" height="32" rx="7" fill="#884209"/>
+<text x="544" y="843" font-size="20" fill="white" font-weight="700">B</text>
+<text x="579" y="843" font-size="20" fill="#884209" font-weight="600">FP5 kernel config · PDM patch</text>
 </svg>
