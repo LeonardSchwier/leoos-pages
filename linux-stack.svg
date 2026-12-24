@@ -25,13 +25,13 @@
 <rect x="32" y="299" width="976" height="54" rx="9" fill="#d5efdc"/>
 <rect x="43" y="310" width="32" height="32" rx="7" fill="#16563c"/>
 <text x="52" y="333" font-size="20" fill="white" font-weight="700">C</text>
-<text x="87" y="333" font-size="20" fill="#16563c" font-weight="600">Action broker · Session portal · Permission grants · Egress gate · Security floor</text>
+<text x="87" y="333" font-size="20" fill="#16563c" font-weight="600">Action broker · Session portal · Permission grants · Egress gate · Security floor · Profile export and restore · Encrypted offline backup</text>
 <text x="32" y="390" font-size="18" fill="#566652" font-weight="600">05</text>
 <text x="72" y="390" font-size="22" fill="#1f3025" font-weight="600">Phone shell</text>
 <rect x="32" y="401" width="976" height="54" rx="9" fill="#d5efdc"/>
 <rect x="43" y="412" width="32" height="32" rx="7" fill="#16563c"/>
 <text x="52" y="435" font-size="20" fill="white" font-weight="700">C</text>
-<text x="87" y="435" font-size="20" fill="#16563c" font-weight="600">Lock screen · Launcher · Notification shade</text>
+<text x="87" y="435" font-size="20" fill="#16563c" font-weight="600">Lock screen · Launcher · Notification shade · Command palette</text>
 <text x="32" y="492" font-size="18" fill="#566652" font-weight="600">04</text>
 <text x="72" y="492" font-size="22" fill="#1f3025" font-weight="600">Display &amp; input</text>
 <rect x="32" y="503" width="424" height="54" rx="9" fill="#dcecfb"/>
