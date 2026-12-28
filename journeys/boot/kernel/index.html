@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux kernel starts | Boot | LeoOS</title>
-<meta name="description" content="The upstream Linux kernel unpacks itself, learns the hardware from a map, and takes charge.">
+<meta name="description" content="The mainline Linux kernel, with a few patches, unpacks itself, learns the hardware from a map, and takes charge.">
 <meta property="og:site_name" content="LeoOS">
 <meta property="og:title" content="Linux kernel starts | Boot | LeoOS">
-<meta property="og:description" content="The upstream Linux kernel unpacks itself, learns the hardware from a map, and takes charge.">
+<meta property="og:description" content="The mainline Linux kernel, with a few patches, unpacks itself, learns the hardware from a map, and takes charge.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Linux kernel starts | Boot | LeoOS">
-<meta name="twitter:description" content="The upstream Linux kernel unpacks itself, learns the hardware from a map, and takes charge.">
+<meta name="twitter:description" content="The mainline Linux kernel, with a few patches, unpacks itself, learns the hardware from a map, and takes charge.">
 <meta name="theme-color" content="#f3efe4">
 <link rel="icon" type="image/svg+xml" href="/leoos-pages/brand/favicon.svg">
 <link rel="apple-touch-icon" href="/leoos-pages/brand/apple-touch-icon.png">
 <link rel="manifest" href="/leoos-pages/manifest.webmanifest">
-  <script type="module" crossorigin src="/leoos-pages/assets/index-nOL8EIiI.js"></script>
+  <script type="module" crossorigin src="/leoos-pages/assets/index-CIR7wwKD.js"></script>
   <link rel="stylesheet" crossorigin href="/leoos-pages/assets/index-DQIYM5zw.css">
 <meta property="og:url" content="https://leonardschwier.github.io/leoos-pages/journeys/boot/kernel">
 <meta property="og:image" content="https://leonardschwier.github.io/leoos-pages/og/boot-kernel.png">
@@ -26,7 +26,7 @@
 <link rel="canonical" href="https://leonardschwier.github.io/leoos-pages/journeys/boot/kernel">
 </head>
 <body>
-<div id="app"><main class="prerender"><h1>Linux kernel starts</h1><p>The upstream Linux kernel unpacks itself, learns the hardware from a map, and takes charge.</p><p>The kernel is the core of the operating system. It first unpacks itself, then switches on the memory manager, so each program gets its own protected space. It also reads a map of the phone, called the device tree, which says what hardware exists and where. After this, the kernel is in charge of everything.</p><p>The arm64 entry code enables the MMU, copies the device tree, and calls start_kernel. The kernel sets up memory, the scheduler, interrupts and timers, then runs the initcalls that bring up subsystems. The device tree for this phone is arch/arm64/boot/dts/qcom/qcm6490-fairphone-fp5.dts in Linux 7.3.10. It includes kodiak.dtsi, which describes the QCM6490 chip (the Kodiak family, same as the SC7280).</p></main></div>
+<div id="app"><main class="prerender"><h1>Linux kernel starts</h1><p>The mainline Linux kernel, with a few patches, unpacks itself, learns the hardware from a map, and takes charge.</p><p>The kernel is the core of the operating system. It first unpacks itself, then switches on the memory manager, so each program gets its own protected space. It also reads a map of the phone, called the device tree, which says what hardware exists and where. After this, the kernel is in charge of everything.</p><p>The arm64 entry code enables the MMU, copies the device tree, and calls start_kernel. The kernel sets up memory, the scheduler, interrupts and timers, then runs the initcalls that bring up subsystems. The device tree for this phone is arch/arm64/boot/dts/qcom/qcm6490-fairphone-fp5.dts in Linux 7.3.10. It includes kodiak.dtsi, which describes the QCM6490 chip (the Kodiak family, same as the SC7280).</p></main></div>
 <noscript><p>LeoOS needs JavaScript for its interactive journeys.</p></noscript>
 </body>
 </html>
